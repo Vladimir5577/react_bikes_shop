@@ -1,0 +1,9 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo Icon -->
+  <path d="M8 18L20 10L32 18L20 26L8 18Z" fill="currentColor"/>
+  <path d="M8 30L20 22L32 30L20 38L8 30Z" fill="currentColor"/>
+  <path d="M20 38L32 30L44 38L32 46L20 38Z" fill="currentColor"/>
+  <!-- Text -->
+  <text x="52" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="currentColor">Carbonara</text>
+  <text x="52" y="46" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="currentColor">Bike</text>
+</svg>
